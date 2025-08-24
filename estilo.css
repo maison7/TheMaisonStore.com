@@ -1,0 +1,340 @@
+body {
+	margin: 0;
+	background: url(../multimedial/grunge-urban-texture-vector-distressed-260nw-1407571565.webp);
+	background-attachment: fixed;
+	background-size: cover;
+	font-family: 'Arial Blac';
+	font-size: 30px;
+}
+
+header{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-height: 70px;
+
+}
+
+footer{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	background-color: black;
+	min-height: 70px;
+}
+
+
+
+button{
+	font-size: 1rem;
+	padding: 5px;
+	cursor: pointer;
+	filter: grayscale(1);
+		transition: 1s;
+
+}
+
+button:hover {
+	filter: grayscale(0);
+	transform: scale(1.2);
+
+}
+
+
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+						/*INDEX*/
+
+
+
+
+.main{
+	text-align: center;
+
+}
+
+.div_h1{
+	text-align: center;
+	color: darkred;
+	text-decoration: none;
+	color: darkred;
+
+}
+
+
+.imagenMain{
+	width: 1000px;
+	height: 200px;
+}
+
+.clubes{
+	text-align: center;
+}
+ .chelsea{
+ 	text-align: center;
+
+ }
+
+.tercer_link{
+	text-align: center;
+}
+
+.imagen_logo{
+	width: 20em;
+	height: 10em;
+}
+
+.h1{
+	text-decoration: none;
+	color: black;
+	font-size: 20px;
+	text-align: center;
+}
+
+
+.p{ /*EL PARAÍSO DEL FÚTBOL,  AQUÍ PUEDES ENCONTRAR TU MANTO SAGRADO MÁS DESEADO, AL MEJOR PRECIO QUE PODRÁS ENCONTRAR EN EL MERCADO.*/
+	text-align: center;
+	font-size: 30px;
+	color: white;
+
+}
+
+.imagenSec{
+	width: 1000px;
+	height: 200px;
+
+}
+
+.p_2{ /*Registrate aca abajo, haciendo click en la Copa del Mundo, para poder comprar tu manto sagrado!*/
+	text-align: center;
+	font-size: 25px;
+	color: white;
+	font-family: 'Arial Blac';
+
+}
+
+.p3{ /*CATEGORIAS DE CAMISETAS*/
+	text-align: center;
+	font-size: 30px;
+	color: white;
+	text-decoration: underline;
+}
+
+
+.a-index{
+	text-decoration: none;
+	display: flex-direction column;
+	justify-content: space-between;
+	margin: 40px;
+	color: white;
+
+}
+
+.divfooterindex{
+	display: flex;
+
+}
+
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+						/*FORMULARIO*/
+						
+form{
+	width: 490px;
+	height: 440px;
+	backdrop-filter: blur(100px);
+	border: 1px solid black;
+	color: lightgreen;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	margin: 10px;
+}					
+
+label{
+	font-family: 'Arial Blac';
+}
+
+input{
+	width: 250px;
+	height: 30px;
+	background-color: transparent;
+	transition: .5s;
+	color: white;
+	text-align: center;
+}
+
+input:hover{
+	transform: scale(1.05);
+}
+
+.boton-form{
+	margin: 30px;
+	border-radius: 50px;
+	width: 100px;
+	background: lightgreen;
+}
+
+.p-form{
+	font-size: 40px;
+	font-family: broadway;
+	margin: 30px;
+	text-decoration: underline;
+	color: lightgreen;
+}
+
+.div-fm{
+	display: flex;
+	justify-content: center;
+}
+
+
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+						/*CLUBES*/
+
+.asd{
+	display: flex;
+	justify-content: space-between;
+	margin: 200px;
+	text-align: center;
+	color: white;
+	font-family: 'Arial Black';
+	font-size: 20px;
+
+
+}
+
+.img-clubes{
+	border-radius: 50px;
+	height: 550px;
+	width: 450px;
+	border: 10px double green;
+	transition: .5s;
+}
+
+.img-clubes:hover{
+	transform: scale(1.1);
+}
+
+.p-clubes{
+
+  text-transform: uppercase;
+
+}
+
+.p-clubes-camisetas{
+	text-align: center;
+	color: white;
+	font-size: 40px;
+}
+
+
+.volver3{
+	background-color: transparent;
+	color: white;	
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 70px;
+	height: 50px;
+	width: 200px;
+}
+
+.volver2{
+	text-decoration: none;
+	text-align: center;
+	color: white;
+	width: 200px;
+}
+
+.volver{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+						/*SELECCIONES*/
+
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+						/*IDOLOS*/
+
+
+.img-clubes2{
+	border-radius: 50px;
+	height: 550px;
+	width: 450px;
+	border: 10px double green;
+	transition: .5s;
+	background-color: black;
+}
+
+.img-clubes2:hover{
+	transform: scale(1.1);
+}
+
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+/*-------------------------------------------------------*/
+						/*IDOLOS*/
+
+.p-wsp{
+	text-align: center;
+	color: white;
+}
+
+.wsp-img{
+	height: 600px;
+	width: 600px;
+}
+
+.div-wsp{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	margin: 50px;
+}
+
+.asdasd{
+	display: flex;
+	justify-content: space-between;
+	margin: 100px;
+
+}
+
+.img-clubes3{
+	border-radius: 50px;
+	height: 550px;
+	width: 450px;
+	border: 10px double green;
+	transition: .5s;
+	cursor: pointer;
+}
+
+.img-clubes3:hover{
+	transform: scale(1.35);
+}
+
+.pp{
+	font-family: 'Arial Black';
+	text-align: center;
+	font-size: 30px;
+	color: white;
+}
+
+.h3{
+	text-align: center;
+	font-size: 20px;
+	color: white;
+	text-decoration: underline;
+}
